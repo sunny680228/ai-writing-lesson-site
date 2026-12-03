@@ -102,6 +102,11 @@
 .annotation-tool:not(.is-collapsed) .annotation-quick { display: none; }
 .toolbox-embed iframe { display: block; width: 100%; height: min(850px, 80vh); border: 1px solid #c6d2da; border-radius: .65rem; margin-bottom: .65rem; }
 .embed-grid > .embed-card:last-child { grid-column: auto; }
+.static-preview { display: grid; align-items: center; background: #eee8e3; padding-bottom: 2.5rem; }
+.case-thumbnail { display: block; width: 100%; height: auto; }
+.case-cover { margin: 1rem; padding: 2rem .5rem; text-align: center; border: 1px solid #aebec7; border-radius: .85rem; background: #e1eaee; }
+.case-cover strong { display: block; font: 700 clamp(1.15rem, 2.4vw, 1.8rem)/1.5 var(--serif); }
+.static-preview .case-cover span { position: static; display: block; color: var(--ink); background: none; }
 .ai-links { display: flex; flex-wrap: wrap; gap: .75rem; }
 .ai-links a, .skill-templates button {
   color: #fff; background: var(--navy); border: 0; border-radius: .6rem;
